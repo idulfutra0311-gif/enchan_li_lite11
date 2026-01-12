@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "883163479444",
+    "project_id": "enchanli-lite",
+    "storage_bucket": "enchanli-lite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883163479444:android:8890d3dae9e3f1e9ec6381",
+        "android_client_info": {
+          "package_name": "com.enchan.enchan_li_lite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGi2ksE3-oBRWWBY01Yr7guGxNezHyU0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

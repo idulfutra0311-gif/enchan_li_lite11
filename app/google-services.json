@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "883163479444",
+    "firebase_url": "https://enchanli-lite-default-rtdb.firebaseio.com",
+    "project_id": "enchanli-lite",
+    "storage_bucket": "enchanli-lite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:883163479444:android:8890d3dae9e3f1e9ec6381",
+        "android_client_info": {
+          "package_name": "com.enchan.enchan_li_lite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "883163479444-6bfsl3sltqppi035jd1k07okul36r96b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enchan.enchan_li_lite",
+            "certificate_hash": "bf8e556f6e10367ace15e03d6dfe5d708f156412"
+          }
+        },
+        {
+          "client_id": "883163479444-00fp1kufipo41c5hcs6fhpme1glpk8jm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGi2ksE3-oBRWWBY01Yr7guGxNezHyU0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "883163479444-00fp1kufipo41c5hcs6fhpme1glpk8jm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

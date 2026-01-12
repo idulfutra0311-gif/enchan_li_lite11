@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Enchan Li Lite</string>
+
+    <string name="title_main">Daftar Belanja Enchan</string>
+    <string name="desc_add_button">Tambah Barang Baru</string>
+
+    <string name="label_nama_barang">Nama Barang</string>
+    <string name="label_jumlah_barang">Jumlah Barang</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+
+    <string name="hint_email">Masukkan Email</string>
+    <string name="hint_password">Masukkan Password</string>
+    <string name="btn_login">Masuk</string>
+</resources>
